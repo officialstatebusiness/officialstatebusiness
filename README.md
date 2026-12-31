@@ -3,15 +3,23 @@
   <img src="banner-light.png" alt="A sentence tree that reads: CarbonViber makes desktop apps">
 </picture>
 
-### [Grammar Tree](https://github.com/officialstatebusiness/grammar-tree)
-
-Type an English sentence and get its syntax tree, ready to correct. For syntax students and teachers.
-[Try it in your browser](https://officialstatebusiness.github.io/grammar-tree/).
-
-### [Tweakaroo](https://github.com/officialstatebusiness/tweakaroo)
-
-Themes, live effects and widgets for your desktop, with one switch that puts everything back. For Mac, and an early alpha.
-
-### EPIC PDF
+### [EPIC PDF](https://officialstatebusiness.github.io/epic-pdf/)
 
 Documents, spreadsheets, slides, designs, PDFs, photos and video in one app. Coming soon.
+
+<a href="https://officialstatebusiness.github.io/epic-pdf/"><img src="epic-pdf.gif" width="100%" alt="EPIC PDF's front page, then a document, a spreadsheet, slides, a design, a PDF, a photo and a video being edited"></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/officialstatebusiness/tweakaroo">Tweakaroo</a></h3>
+<a href="https://github.com/officialstatebusiness/tweakaroo"><img src="tweakaroo.jpg" alt="Tweakaroo's page of themes, from Neon to Deep Space"></a>
+<p>Themes, live effects and widgets for your desktop, with one switch that puts everything back. For Mac, and an early alpha.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/officialstatebusiness/grammar-tree">Grammar Tree</a></h3>
+<a href="https://officialstatebusiness.github.io/grammar-tree/"><img src="grammar-tree.jpg" alt="A syntax tree for a sentence about a farm cat, open in Grammar Tree"></a>
+<p>Type an English sentence and get its syntax tree, ready to correct. <a href="https://officialstatebusiness.github.io/grammar-tree/">Try it in your browser</a>.</p>
+</td>
+</tr>
+</table>
