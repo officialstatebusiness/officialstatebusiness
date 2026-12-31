@@ -5,9 +5,15 @@
 
 ### [EPIC PDF](https://officialstatebusiness.github.io/epic-pdf/)
 
-Documents, spreadsheets, slides, designs, PDFs, photos and video in one app. Coming soon.
+Documents, spreadsheets, slides, designs, PDFs, photos and video in one app. Free for Mac, with [all the code](https://github.com/officialstatebusiness/epic-pdf) open.
 
 <a href="https://officialstatebusiness.github.io/epic-pdf/"><img src="epic-pdf-tour.gif" width="100%" alt="EPIC PDF's front page, then a document, a spreadsheet, slides, a design, a PDF, a photo and a video being edited"></a>
+
+### [Yutu](https://github.com/officialstatebusiness/yutu-linux)
+
+A Linux system for games and everyday work, with its own desktop and game menu. Early, and free to build and change.
+
+<a href="https://github.com/officialstatebusiness/yutu-linux"><img src="yutu.jpg" width="100%" alt="Yutu's game menu in white with a soft blue glow"></a>
 
 <table>
 <tr>
