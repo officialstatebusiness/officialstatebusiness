@@ -7,7 +7,7 @@
 
 Documents, spreadsheets, slides, designs, PDFs, photos and video in one app. Coming soon.
 
-<a href="https://officialstatebusiness.github.io/epic-pdf/"><img src="epic-pdf.gif" width="100%" alt="EPIC PDF's front page, then a document, a spreadsheet, slides, a design, a PDF, a photo and a video being edited"></a>
+<a href="https://officialstatebusiness.github.io/epic-pdf/"><img src="epic-pdf-tour.gif" width="100%" alt="EPIC PDF's front page, then a document, a spreadsheet, slides, a design, a PDF, a photo and a video being edited"></a>
 
 <table>
 <tr>
