@@ -9,6 +9,12 @@ Documents, spreadsheets, slides, designs, PDFs, photos and video in one app. Fre
 
 <a href="https://officialstatebusiness.github.io/epic-pdf/"><img src="epic-pdf-tour.gif" width="100%" alt="EPIC PDF's front page, then a document, a spreadsheet, slides, a design, a PDF, a photo and a video being edited"></a>
 
+### [Emberloom](https://officialstatebusiness.github.io/emberloom/)
+
+Make video, pictures, music and sound on your own Mac, with no account. Early, only for Macs with an Apple chip, and [all the code](https://github.com/officialstatebusiness/emberloom) is open.
+
+<a href="https://officialstatebusiness.github.io/emberloom/"><img src="emberloom.jpg" width="100%" alt="Emberloom open on its video maker, with a glowing red core behind a row of makers"></a>
+
 ### [Yutu](https://github.com/officialstatebusiness/yutu-linux)
 
 A Linux system for games and everyday work, with its own desktop and game menu. Early, and free to build and change.
