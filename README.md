@@ -23,7 +23,7 @@ A Linux system for games and everyday work, with its own desktop and game menu. 
 
 ### [Larkhand](https://github.com/officialstatebusiness/larkhand)
 
-Run your Mac with your voice, your hands or your head. What you say and what the camera sees stay on your Mac. Only for Macs with an Apple chip, and for now you build it yourself with Apple's free Xcode.
+Run your Mac with your voice, your hands or your head. Speech is understood on your Mac by default, camera pictures never leave it, and it goes online only when you ask for something like the weather. Only for Macs with an Apple chip, and for now you build it yourself with Apple's free Xcode.
 
 <table>
 <tr>
