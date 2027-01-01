@@ -41,7 +41,7 @@ A Linux system for games and everyday work, with its own desktop and game menu. 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/officialstatebusiness/larkhand">Larkhand</a></h3>
 <a href="https://github.com/officialstatebusiness/larkhand"><img src="larkhand.jpg" alt="A blue lark singing on a gloved hand"></a>
-<p>Run your Mac with your voice, your hands or your head. Speech is understood on your Mac by default, camera pictures never leave it, and it goes online only when you ask for something like the weather. <a href="https://github.com/officialstatebusiness/larkhand/releases/latest">Download it</a> for Macs with an Apple chip.</p>
+<p>Run your computer with your voice, your hands or your head. Speech is understood on your computer by default, camera pictures never leave it, and it goes online only when you ask for something like the weather. <a href="https://github.com/officialstatebusiness/larkhand/releases/latest">Download it</a> for Macs with an Apple chip, Windows or Linux. The Windows and Linux versions are new and do less.</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/officialstatebusiness/tweakaroo">Tweakaroo</a></h3>
