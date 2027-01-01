@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-<a href="#make-things"><img src="go-make.png" width="24%" alt="Make things"></a>
-<a href="#run-your-computer"><img src="go-computer.png" width="24%" alt="Run your computer"></a>
-<a href="#keep-private-things-private"><img src="go-private.png" width="24%" alt="Keep private things private"></a>
-<a href="#learn"><img src="go-learn.png" width="24%" alt="Learn"></a>
+<a href="#user-content-make-things"><img src="go-make.png" width="24%" alt="Make things"></a>
+<a href="#user-content-run-your-computer"><img src="go-computer.png" width="24%" alt="Run your computer"></a>
+<a href="#user-content-keep-private-things-private"><img src="go-private.png" width="24%" alt="Keep private things private"></a>
+<a href="#user-content-learn"><img src="go-learn.png" width="24%" alt="Learn"></a>
 </p>
 
 ## Make things
