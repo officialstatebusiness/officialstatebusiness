@@ -4,10 +4,11 @@
 </picture>
 
 <p align="center">
-<a href="#user-content-make-things"><img src="go-make.png" width="24%" alt="Make things"></a>
-<a href="#user-content-run-your-computer"><img src="go-computer.png" width="24%" alt="Run your computer"></a>
-<a href="#user-content-keep-private-things-private"><img src="go-private.png" width="24%" alt="Keep private things private"></a>
-<a href="#user-content-learn"><img src="go-learn.png" width="24%" alt="Learn"></a>
+<a href="#user-content-make-things"><img src="go-make.png" width="19%" alt="Make things"></a>
+<a href="#user-content-run-your-computer"><img src="go-computer.png" width="19%" alt="Run your computer"></a>
+<a href="#user-content-test-your-computer"><img src="go-test.png" width="19%" alt="Test your computer"></a>
+<a href="#user-content-keep-private-things-private"><img src="go-private.png" width="19%" alt="Keep private things private"></a>
+<a href="#user-content-learn"><img src="go-learn.png" width="19%" alt="Learn"></a>
 </p>
 
 ## Make things
@@ -46,6 +47,23 @@ A Linux system for games and everyday work, with its own desktop and game menu. 
 <h3><a href="https://github.com/officialstatebusiness/tweakaroo">Tweakaroo</a></h3>
 <a href="https://github.com/officialstatebusiness/tweakaroo"><img src="tweakaroo.jpg" alt="Tweakaroo's page of themes, from Neon to Deep Space"></a>
 <p>Themes, live effects and widgets for your desktop, with one switch that puts everything back. An early alpha for Mac, Windows and Linux.</p>
+</td>
+</tr>
+</table>
+
+## Test your computer
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/officialstatebusiness/fullclack">Fullclack</a></h3>
+<a href="https://github.com/officialstatebusiness/fullclack"><img src="fullclack.jpg" alt="Fullclack showing a laptop taken apart in 3D, colored by heat"></a>
+<p>Checks your keys, mouse, controller, sound, camera and screen, shows live stats, battery and specs, and takes your computer apart in 3D. <a href="https://github.com/officialstatebusiness/fullclack/releases/latest">Download it</a> for Mac, Windows or Linux.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://officialstatebusiness.github.io/glasstrue/">Glasstrue</a></h3>
+<a href="https://officialstatebusiness.github.io/glasstrue/"><img src="glasstrue.jpg" alt="Glasstrue's page, with strips of dark, light and gray bars for judging a screen"></a>
+<p>Set up your screen by eye, with exact reference colors, test patterns and sample videos. Works in any browser on Mac, Windows, Linux and phones, with <a href="https://github.com/officialstatebusiness/glasstrue">all the code</a> open.</p>
 </td>
 </tr>
 </table>
