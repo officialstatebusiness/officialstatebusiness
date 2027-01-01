@@ -21,6 +21,10 @@ A Linux system for games and everyday work, with its own desktop and game menu. 
 
 <a href="https://github.com/officialstatebusiness/yutu-linux"><img src="yutu.jpg" width="100%" alt="Yutu's game menu in white with a soft blue glow"></a>
 
+### [Larkhand](https://github.com/officialstatebusiness/larkhand)
+
+Run your Mac with your voice, your hands or your head. What you say and what the camera sees stay on your Mac. Only for Macs with an Apple chip, and for now you build it yourself with Apple's free Xcode.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -32,6 +36,18 @@ A Linux system for games and everyday work, with its own desktop and game menu. 
 <h3><a href="https://github.com/officialstatebusiness/grammar-tree">Grammar Tree</a></h3>
 <a href="https://officialstatebusiness.github.io/grammar-tree/"><img src="grammar-tree.jpg" alt="A syntax tree for a sentence about a farm cat, open in Grammar Tree"></a>
 <p>Type an English sentence and get its syntax tree, ready to correct. <a href="https://officialstatebusiness.github.io/grammar-tree/">Try it in your browser</a>, or get the app for Mac, Windows or Linux.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://officialstatebusiness.github.io/brokerbroom/">Brokerbroom</a></h3>
+<a href="https://officialstatebusiness.github.io/brokerbroom/"><img src="brokerbroom.jpg" alt="Brokerbroom's page, with a dot for each of 600 data brokers waiting to be swept away"></a>
+<p>Writes the letters that tell 600 data brokers to delete your details, and tracks who answered. Works in any browser on Mac, Windows and Linux, with <a href="https://github.com/officialstatebusiness/brokerbroom">all the code</a> open.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://officialstatebusiness.github.io/tattlesnip/">Tattlesnip</a></h3>
+<a href="https://officialstatebusiness.github.io/tattlesnip/"><img src="tattlesnip.jpg" alt="Tattlesnip's page, with a box for dropping in photos and text files"></a>
+<p>Finds hidden locations and private details in photos and text, and snips them out before you share. Works in any browser on Mac, Windows and Linux, with <a href="https://github.com/officialstatebusiness/tattlesnip">all the code</a> open.</p>
 </td>
 </tr>
 </table>
